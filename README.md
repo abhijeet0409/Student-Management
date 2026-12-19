@@ -120,5 +120,14 @@ Contributors names and contact info
 Abhijeet
 [abhijeetshr0409@gmail.com]
 
+## Compile locally
 
+This repository contains a classroom grading demonstration. Use Node.js 20 or newer:
 
+```sh
+npm ci
+npm run build
+```
+
+The compiler writes contract ABIs and bytecode to the ignored `build/` directory.
+This is a compile-only check; it does not deploy or transact on a blockchain. Do not put real student information on a public chain.
