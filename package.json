@@ -1,0 +1,11 @@
+{
+  "name": "student-management",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "solcjs --base-path . --include-path node_modules --abi --bin -o build management.sol"
+  },
+  "devDependencies": {
+    "solc": "0.8.30"
+  }
+}
